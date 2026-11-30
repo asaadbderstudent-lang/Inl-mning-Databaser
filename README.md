@@ -6,7 +6,7 @@ Omran Bder - YH26
 Jag har skapat en databas för en liten bokhandel. Databasen håller koll på vilka böcker som finns i butiken, vilka kunder som handlar och vilka beställningar som görs.
 
 ## ER-diagram
-![ER-diagram för bokhandel](images/er-diagram.png)
+![ER-diagram för bokhandel](Images/er-diagram.png)
 
 ---
 
